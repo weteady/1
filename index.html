@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Mostafa | Links</title>
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #0f0f0f;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 25px 12px;
+      color: #fff;
+    }
+
+    .phone-page {
+      width: 100%;
+      max-width: 420px;
+      min-height: 850px;
+      background: #181818;
+      border-radius: 34px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    .cover {
+      height: 180px;
+      background: linear-gradient(135deg, #173f8f, #295fb8, #0b2f75);
+      border-bottom-left-radius: 55% 25%;
+      border-bottom-right-radius: 55% 25%;
+    }
+
+    .profile-image {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: #21aee4;
+      border: 5px solid #141414;
+      position: absolute;
+      top: 105px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.7);
+      direction: ltr;
+    }
+
+    .profile-image strong {
+      font-size: 21px;
+      margin-bottom: 8px;
+    }
+
+    .profile-image span {
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .content {
+      padding: 100px 30px 35px;
+      text-align: center;
+    }
+
+    .name {
+      font-size: 27px;
+      font-weight: 800;
+      margin-bottom: 15px;
+      direction: ltr;
+    }
+
+    .job {
+      color: #8e8e8e;
+      font-size: 16px;
+      margin-bottom: 48px;
+      line-height: 1.5;
+      direction: ltr;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .link-card {
+      height: 78px;
+      background: #202020;
+      border-radius: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px 0 18px;
+      color: #fff;
+      text-decoration: none;
+      box-shadow:
+        8px 8px 18px rgba(0, 0, 0, 0.55),
+        -4px -4px 12px rgba(255, 255, 255, 0.03);
+      transition: 0.25s ease;
+      direction: ltr;
+    }
+
+    .link-card:hover {
+      transform: translateY(-4px);
+      background: #252525;
+    }
+
+    .left-side {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .icon-box {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: #181818;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow:
+        inset 2px 2px 6px rgba(0, 0, 0, 0.55),
+        3px 3px 10px rgba(0, 0, 0, 0.55);
+      font-size: 25px;
+    }
+
+    .link-title {
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .arrow {
+      color: #575757;
+      font-size: 22px;
+    }
+
+    .whatsapp { color: #25d366; }
+    .facebook { color: #1877f2; }
+    .phone { color: #20a8ff; }
+    .email { color: #ffbf2f; }
+    .location { color: #ff4f5a; }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 0;
+        background: #181818;
+      }
+
+      .phone-page {
+        max-width: 100%;
+        min-height: 100vh;
+        border-radius: 0;
+      }
+
+      .content {
+        padding-left: 22px;
+        padding-right: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="phone-page">
+    <div class="cover"></div>
+
+    <div class="profile-image">
+      <strong>imgbb.com</strong>
+      <span>image not found</span>
+    </div>
+
+    <section class="content">
+      <h1 class="name">M / Mohamed Mostafa</h1>
+      <p class="job">Appliance Maintenance & Electronics Technician</p>
+
+      <div class="links">
+        <a class="link-card" href="https://wa.me/201000000000" target="_blank">
+          <div class="left-side">
+            <div class="icon-box whatsapp"><i class="fa-brands fa-whatsapp"></i></div>
+            <span class="link-title">WhatsApp</span>
+          </div>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </a>
+
+        <a class="link-card" href="https://facebook.com/username" target="_blank">
+          <div class="left-side">
+            <div class="icon-box facebook"><i class="fa-brands fa-facebook-f"></i></div>
+            <span class="link-title">Facebook</span>
+          </div>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </a>
+
+        <a class="link-card" href="tel:+201000000000">
+          <div class="left-side">
+            <div class="icon-box phone"><i class="fa-solid fa-phone"></i></div>
+            <span class="link-title">Call Me</span>
+          </div>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </a>
+
+        <a class="link-card" href="mailto:example@email.com">
+          <div class="left-side">
+            <div class="icon-box email"><i class="fa-solid fa-envelope"></i></div>
+            <span class="link-title">Email</span>
+          </div>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </a>
+
+        <a class="link-card" href="https://maps.google.com" target="_blank">
+          <div class="left-side">
+            <div class="icon-box location"><i class="fa-solid fa-location-dot"></i></div>
+            <span class="link-title">Location</span>
+          </div>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
